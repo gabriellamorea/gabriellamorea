@@ -1,3 +1,5 @@
+ ![Banner](github-banner.jpg)
+
 ## Hi there 👋
 
 <!--
