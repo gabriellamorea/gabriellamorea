@@ -1,18 +1,14 @@
  ![Banner](github-banner.jpg)
 
-## Hi there 👋
+Sou estudante de Segurança da Informação, atuando como aprendiz na Ambev, com interesse em cloud e automação de processos.
 
-<!--
-**gabriellamorea/gabriellamorea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔭 No momento estou
+- Cursando AWS Academy Cloud Architecting
+- Aprofundando segurança prática (TryHackMe, ISC2 CC)
+- Automatizando processos com VBA e Power Query
 
-Here are some ideas to get you started:
+## 📫 Contato
+- LinkedIn: www.linkedin.com/in/gabriel-lins-lamorea-791990348
+- E-mail: gablinslamorea@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
